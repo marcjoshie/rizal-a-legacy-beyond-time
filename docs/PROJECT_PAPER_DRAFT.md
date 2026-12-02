@@ -14,11 +14,11 @@ Rizal's education in the Philippines and Europe, his novels, reform activity, an
 
 ## Creative and cultural rationale
 
-The interface draws on the atmosphere of historical publications and museum displays: parchment colors, editorial typography, exhibit numbering, restrained borders, and framed visuals. Placeholders are labeled so design does not masquerade as historical evidence.
+The interface draws on historical publications and museum displays: parchment colors, editorial typography, exhibit numbering, restrained borders, and framed archival visuals. Nine sourced images are stored locally. Six depict historical objects or reproduce historical materials; three are modern site photographs explicitly labeled by date. Captions expose provenance limits so visual atmosphere does not masquerade as historical proof. Full attribution and licenses appear in the image credits register.
 
 ## Technical implementation
 
-The frontend uses React, Vite, TypeScript, React Router, Tailwind CSS, Motion for React, and Lucide React. Content is local. Interactions include a timeline, comparative novels, an ideas explorer, reading progress, and reflection prompts. The application requires no backend or account.
+The frontend uses React, Vite, TypeScript, React Router, Tailwind CSS, Motion for React, and Lucide React. Content and media are local. Interactions include an artifact viewer, schematic travel sequence, manuscript study, timeline, comparative novels, an ideas explorer, an exhibit on tensions within Rizal's thought, reading progress, and reflection prompts. The application requires no backend or account. Image dialogs expose provenance, creator, date, and license while allowing visitors to inspect details.
 
 ## Contemporary relevance and Computer Science
 

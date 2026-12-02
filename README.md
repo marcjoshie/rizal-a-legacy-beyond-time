@@ -15,7 +15,9 @@ Quality checks: `npm run lint` and `npm run build` (includes TypeScript checking
 
 Entrance; The Making of Rizal; Beyond the Islands; The Pen as a Weapon; Inside the Mind of Rizal; A Life of Service; The Final Chapter; A Legacy That Lives; References & Credits.
 
-Historical materials are cited by bracketed reference numbers. Interpretations and contemporary reflections are labeled. Images are intentionally styled placeholders pending source and license verification. See [historical references](docs/HISTORICAL_REFERENCES.md) and [image credits](docs/IMAGE_CREDITS.md).
+Historical materials are cited by bracketed reference numbers. Interpretations and contemporary reflections are labeled. Nine locally stored archival reproductions and modern site photographs have source and license metadata; provenance limits appear in their captions and in [image credits](docs/IMAGE_CREDITS.md). See also [historical references](docs/HISTORICAL_REFERENCES.md).
+
+Interactive exhibits include an accessible artifact dialog, schematic travel sequence, manuscript study, novel comparison, intellectual tensions, timeline, and reflection prompts.
 
 ## Deployment
 
