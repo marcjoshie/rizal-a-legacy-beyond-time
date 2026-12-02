@@ -18,4 +18,8 @@ Pending verification: visual screenshot review, full keyboard accessibility audi
 - Direct refresh of `/gallery/life` worked in development. Direct refresh of `/gallery/ideals` worked in the local production preview on port 4173.
 - Nine local images total approximately 1.27 MB after converting three modern photographs to WebP. Provenance and license details are listed in `IMAGE_CREDITS.md`.
 
-Remaining: full WCAG audit, manual verification of every external source page, production Vercel smoke test, and an image provenance review of records flagged provisional. Browser screenshots were inspected for the homepage and a gallery at mobile size; they were not saved as deliverables.
+Remaining: full WCAG audit, manual verification of every external source page, and an image provenance review of records flagged provisional. Browser screenshots were inspected for the homepage and a gallery at mobile size; they were not saved as deliverables.
+
+## Production smoke test
+
+After GitHub push, the connected Vercel project created a Ready production deployment at https://rizal-a-legacy-beyond-time.vercel.app/. In the production browser, all nine routes loaded with their expected headings. Direct refresh of `/gallery/ideals` worked. At a 390px viewport, the mobile menu and portrait artifact dialog worked; Escape closed the dialog. The portrait loaded. Separate HTTP HEAD checks returned 200 for all nine local image URLs. This is a smoke test, not a full production accessibility audit.
